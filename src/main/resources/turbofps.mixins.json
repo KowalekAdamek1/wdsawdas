@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "dev.turbofps.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientMixin",
+    "SoundSystemMixin",
+    "ParticleManagerMixin",
+    "ClientWorldMixin",
+    "EntityRenderManagerMixin",
+    "BlockEntityRenderManagerMixin",
+    "EntityRendererMixin",
+    "WeatherMixin",
+    "SkyMixin",
+    "AtlasMixin",
+    "HudMixin",
+    "OverlayMixin",
+    "ToastMixin",
+    "FpsLimiterMixin",
+    "FogAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

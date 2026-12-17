@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "turbofps",
+  "version": "${version}",
+  "name": "TurboFPS",
+  "description": "Ustawienia FPS, własne menu ESC i wyciszanie pojedynczych dźwięków.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.turbofps.TurboFps"] },
+  "mixins": ["turbofps.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "~1.21.11", "java": ">=21" }
+}
